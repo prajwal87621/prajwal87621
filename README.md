@@ -15,7 +15,7 @@
 ---
 
 ## 🚀 Featured Projects
-🔹 **[Air Quality Guardian (IoT + 5G)](https://prajwal87621.github.io/Air-Quality-Guardian/)**  
+🔹 **[Air Quality Guardian (IoT + 5G)](https://github.com/prajwal87621/Air-Quality-Guardian)**  
 Real-time air quality monitoring using ESP32 + sensors, with AQI forecasting (92% accuracy) and automated purifier control.  
 
 🔹 **[Signal Modulation Simulator](https://github.com/prajwal87621/Signal-Modulation-Simulation)**  
